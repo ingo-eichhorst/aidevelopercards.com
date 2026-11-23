@@ -1364,6 +1364,110 @@
       .hero-details .stat-item { padding: 0; border: 0; }
       .hero-details .stat-num { font-size: 32px; }
     }
+
+    /* ── Buy panel, benefits, box contents (2026-11-23) ───────── */
+    .hero-buy { display: flex; align-items: center; gap: 20px 28px; flex-wrap: wrap; margin-top: 32px; position: relative; z-index: 2; }
+    .hero-price { display: flex; flex-direction: row; align-items: center; gap: 8px 20px; flex-basis: 100%; flex-wrap: wrap; }
+    .hero-price-num { font-family: var(--font-display); font-weight: 800; font-size: clamp(34px, 3.6vw, 56px); line-height: 1; color: #fff; letter-spacing: -0.01em; }
+    .hero-price-meta { font-size: 12px; line-height: 1.55; color: rgba(226,226,240,.88); max-width: 320px; }
+    .btn-buy {
+      display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+      background: #BEFF00; color: #0c0908;
+      font-family: var(--font-display); font-weight: 800;
+      font-size: clamp(16px, 1.45vw, 21px); letter-spacing: 0.03em;
+      padding: 20px 44px; text-decoration: none;
+      box-shadow: 0 0 0 4px rgba(190,255,0,.22), 0 14px 44px rgba(190,255,0,.38);
+      transition: transform .15s, box-shadow .2s, background .2s;
+    }
+    .btn-buy:hover { background: #D4FF00; transform: translateY(-2px); box-shadow: 0 0 0 6px rgba(190,255,0,.3), 0 18px 56px rgba(190,255,0,.5); }
+    .btn-buy:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    .btn-buy .arrow { transition: transform .2s; }
+    .btn-buy:hover .arrow { transform: translateX(4px); }
+    [data-theme="light"] .page-buy .btn-buy { background: var(--green); color: #fff; box-shadow: 0 0 0 4px rgba(74,130,0,.16), 0 14px 40px rgba(74,130,0,.32); }
+    [data-theme="light"] .page-buy .btn-buy:hover { background: #3A6800; }
+    [data-theme="light"] .page-buy .btn-buy:focus-visible { outline-color: var(--text); }
+    .page-buy { display: flex; align-items: center; gap: 16px 28px; flex-wrap: wrap; }
+    .page-buy .hero-price-num { color: var(--text); }
+    .page-buy .hero-price-meta { color: var(--text-dim); }
+    .hero-details .page-buy { display: none; margin: 8px 0 24px; }
+    #cta .btn-buy { font-size: clamp(17px, 1.6vw, 22px); padding: 22px 52px; }
+    [data-theme="light"] #cta .btn-buy { background: var(--green); color: #fff; box-shadow: 0 0 0 4px rgba(74,130,0,.16), 0 14px 40px rgba(74,130,0,.32); }
+    [data-theme="light"] #cta .btn-buy:hover { background: #3A6800; }
+    @media (max-width: 759px) {
+      #hero .hero-buy { display: none; }
+      .hero-details .hero-intro { display: flex; flex-direction: column; }
+      .hero-details .page-buy { display: flex; order: -1; margin: 0 0 28px; }
+      .page-buy .hero-price { flex-direction: row; align-items: baseline; gap: 14px; flex-wrap: wrap; flex-basis: 100%; }
+      .page-buy .hero-price-num { font-size: 40px; }
+    }
+    @media (max-width: 600px) {
+      .page-buy .btn-buy, .page-buy .btn-trial { width: 100%; padding: 18px 24px; font-size: 18px; }
+    }
+    @media (min-width: 760px) and (max-width: 1100px) {
+      #hero .hero-buy { margin-top: 18px; gap: 14px 20px; }
+      #hero .btn-buy { padding: 14px 26px; font-size: 15px; }
+      #hero .btn-trial { padding: 12px 20px; font-size: 14px; }
+      #hero .hero-price-num { font-size: 30px; }
+      #hero .hero-price-meta { font-size: 11px; }
+    }
+
+    #benefits { padding: 96px 0; border-bottom: 1px solid var(--border); }
+    .benefits-title { font-family: var(--font-display); font-weight: 800; font-size: clamp(32px, 5vw, 60px); line-height: 1; letter-spacing: -0.02em; }
+    .benefits-lead { margin-top: 20px; max-width: 640px; font-size: 15px; line-height: 1.8; color: var(--text-dim); }
+    .benefit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-top: 48px; }
+    .benefit { background: var(--bg); padding: 32px 28px; display: flex; flex-direction: column; gap: 14px; }
+    .benefit-card { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); }
+    .benefit-card b { font-weight: 700; }
+    .benefit-problem { font-family: var(--font-display); font-weight: 700; font-size: 21px; line-height: 1.25; color: var(--text); }
+    .benefit-fix { font-size: 14px; line-height: 1.75; color: var(--text-dim); }
+    .box-row { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; margin-top: 56px; }
+    .box-title { font-family: var(--font-display); font-weight: 800; font-size: 26px; margin-bottom: 18px; }
+    .box-list { list-style: none; display: grid; gap: 10px; }
+    .box-list li { font-size: 14px; line-height: 1.6; color: var(--text-dim); padding-left: 26px; position: relative; }
+    .box-list li::before { content: '\2713'; position: absolute; left: 0; color: var(--green); font-weight: 700; }
+    .box-list li strong { color: var(--text); font-weight: 600; }
+    .box-row .page-buy { justify-content: flex-start; padding: 32px; border: 1px solid var(--border2); background: var(--bg2); }
+    @media (max-width: 900px) {
+      .benefit-grid { grid-template-columns: 1fr 1fr; }
+      .box-row { grid-template-columns: 1fr; gap: 32px; }
+    }
+    @media (max-width: 600px) {
+      #benefits { padding: 64px 0; }
+      .benefit-grid { grid-template-columns: 1fr; }
+      .benefit { padding: 24px 20px; }
+      .benefit-problem { font-size: 19px; }
+      .box-row .page-buy { padding: 20px; }
+    }
+    .btn-trial {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      border: 2px solid #BEFF00; color: #BEFF00; background: rgba(12,9,8,.45);
+      font-family: var(--font-display); font-weight: 700;
+      font-size: clamp(15px, 1.25vw, 18px); letter-spacing: 0.03em;
+      padding: 18px 30px; text-decoration: none;
+      transition: background .2s, color .2s;
+    }
+    .btn-trial:hover { background: #BEFF00; color: #0c0908; }
+    .btn-trial:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    [data-theme="light"] .page-buy .btn-trial, [data-theme="light"] .trial-box .btn-trial, [data-theme="light"] #cta .btn-trial { border-color: var(--green); color: var(--green); background: transparent; }
+    [data-theme="light"] .page-buy .btn-trial:hover, [data-theme="light"] .trial-box .btn-trial:hover, [data-theme="light"] #cta .btn-trial:hover { background: var(--green); color: #fff; }
+    [data-theme="light"] .btn-trial:focus-visible { outline-color: var(--text); }
+    .buy-code { flex-basis: 100%; margin: 0; font-size: 12px; letter-spacing: 0.02em; color: rgba(226,226,240,.85); }
+    .page-buy .buy-code, .cta-code { color: var(--text-dim); }
+    .cta-actions { display: flex; gap: 16px 20px; justify-content: center; align-items: center; flex-wrap: wrap; }
+    .cta-code { margin-top: 18px; text-align: center; }
+    .trial-box { padding: 32px; border: 2px solid var(--green); background: var(--bg2); display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+    .trial-label { font-size: 11px; letter-spacing: 0.14em; color: var(--green); }
+    .trial-title { font-family: var(--font-display); font-weight: 800; font-size: 28px; line-height: 1.1; }
+    .trial-text { font-size: 14px; line-height: 1.75; color: var(--text-dim); }
+    @media (max-width: 600px) {
+      .trial-box { padding: 24px 20px; }
+      .trial-box .btn-trial, .cta-actions a { width: 100%; }
+      #cta .btn-buy { padding: 20px 16px; font-size: 17px; white-space: nowrap; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .btn-buy, .btn-buy .arrow, .btn-trial { transition: none; }
+      .btn-buy:hover { transform: none; }
+    }
   </style>
 </head>
 <body>
@@ -1428,9 +1532,6 @@
           <span class="icon-sun">&#9788;</span>
           <span class="icon-moon">&#9790;</span>
         </button>
-        <a href="https://app.aidevelopercards.com/app/?view=payment" class="nav-cta" data-i18n="nav.cta">
-          Buy now
-        </a>
         <button class="nav-hamburger" id="navHamburger" aria-label="Open navigation menu" aria-expanded="false">&#9776;</button>
       </div>
     </div>
@@ -1461,6 +1562,16 @@
         <span class="line2">with_AI</span>
       </h1>
 
+      <div class="hero-buy">
+        <div class="hero-price">
+          <span class="hero-price-num" data-i18n="buy.price">€79</span>
+          <span class="hero-price-meta" data-i18n-html="buy.meta">per box, final price<br>plus €6.90 DHL shipping · delivery within Germany only</span>
+        </div>
+        <a href="https://app.aidevelopercards.com/app/?view=payment" class="btn-buy" data-i18n-html="buy.button">Buy now <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a href="https://app.aidevelopercards.com/app/?view=story&amp;chapter=prolog" class="btn-trial" data-i18n-html="trial.button">Try for free <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <p class="buy-code" data-i18n="buy.code">Got a discount code? Redeem it on the order page.</p>
+      </div>
+
     </div>
   </section>
 
@@ -1469,15 +1580,21 @@
       <div class="hero-intro">
       <p class="hero-body" data-i18n-html="hero.body"><strong>For developers, team leads and trainers.</strong><br>9 quests and 45+ methods for building, modernizing and operating software with AI. Learn to give coding agents clear tasks and check their results.</p>
 
+      <div class="hero-buy page-buy">
+        <div class="hero-price">
+          <span class="hero-price-num" data-i18n="buy.price">€79</span>
+          <span class="hero-price-meta" data-i18n-html="buy.meta">per box, final price<br>plus €6.90 DHL shipping · delivery within Germany only</span>
+        </div>
+        <a href="https://app.aidevelopercards.com/app/?view=payment" class="btn-buy" data-i18n-html="buy.button">Buy now <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a href="https://app.aidevelopercards.com/app/?view=story&amp;chapter=prolog" class="btn-trial" data-i18n-html="trial.button">Try for free <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <p class="buy-code" data-i18n="buy.code">Got a discount code? Redeem it on the order page.</p>
+      </div>
       <div class="hero-actions">
-        <a href="https://app.aidevelopercards.com/app/?view=payment" class="btn-primary display" data-i18n="cta.button">
-          Buy now – €79
-        </a>
+        <a href="#benefits" class="btn-ghost" data-i18n-html="hero.more">grep problem ./deck <span class="arrow">&rarr;</span></a>
         <a href="#showcase" class="btn-ghost">
           ls ./cards <span class="arrow">&rarr;</span>
         </a>
       </div>
-      <p class="cta-note" data-i18n="hero.price">€79 per box, final price, plus €6.90 DHL shipping per order. Delivery within Germany only.</p>
 
       </div>
 
@@ -1502,10 +1619,64 @@
     </div>
   </section>
 
-  <!-- ── DEFINITION ───────────────────────────────────────────── -->
-  <section id="about" aria-label="About AI Developer Cards">
+  <!-- ── BENEFITS: one problem, one card ─────────────────────────── -->
+  <section id="benefits" aria-labelledby="benefits-title">
     <div class="container">
-      <p class="about-def reveal" data-i18n-html="about.def"><strong>AI Developer Cards</strong> is a card deck and companion app by Ingo Eichhorst and Ralf D. Mueller. Developers use the methods on their own tasks. Team leads use them to establish shared practices. Trainers use them for workshops. The deck covers 45+ methods in nine quests, from prototypes to production. It draws on experience from 100+ developer workshops.</p>
+      <div class="section-label reveal">
+        <span class="section-num">&gt;</span> grep -r problem ./deck
+      </div>
+      <h2 id="benefits-title" class="benefits-title reveal" data-i18n="benefits.title">Your problem. Your card.</h2>
+      <p class="benefits-lead reveal" data-i18n="benefits.lead"></p>
+      <div class="benefit-grid">
+      <article class="benefit reveal">
+        <div class="benefit-card"><b>Prompt &amp; Context Engineering</b> · Quest 0</div>
+        <h3 class="benefit-problem" data-i18n="benefits.b1.problem"></h3>
+        <p class="benefit-fix" data-i18n="benefits.b1.fix"></p>
+      </article>
+      <article class="benefit reveal">
+        <div class="benefit-card"><b>Safety Rails First</b> · Quest 3</div>
+        <h3 class="benefit-problem" data-i18n="benefits.b2.problem"></h3>
+        <p class="benefit-fix" data-i18n="benefits.b2.fix"></p>
+      </article>
+      <article class="benefit reveal">
+        <div class="benefit-card"><b>AI Penetration Testing</b> · Quest 8</div>
+        <h3 class="benefit-problem" data-i18n="benefits.b3.problem"></h3>
+        <p class="benefit-fix" data-i18n="benefits.b3.fix"></p>
+      </article>
+      <article class="benefit reveal">
+        <div class="benefit-card"><b>Agent Sandbox</b> · Quest 2</div>
+        <h3 class="benefit-problem" data-i18n="benefits.b4.problem"></h3>
+        <p class="benefit-fix" data-i18n="benefits.b4.fix"></p>
+      </article>
+      <article class="benefit reveal">
+        <div class="benefit-card"><b>Token Efficiency</b> · Quest 6</div>
+        <h3 class="benefit-problem" data-i18n="benefits.b5.problem"></h3>
+        <p class="benefit-fix" data-i18n="benefits.b5.fix"></p>
+      </article>
+      <article class="benefit reveal">
+        <div class="benefit-card"><b>Dark Factory</b> · Quest 6</div>
+        <h3 class="benefit-problem" data-i18n="benefits.b6.problem"></h3>
+        <p class="benefit-fix" data-i18n="benefits.b6.fix"></p>
+      </article>
+      </div>
+      <div class="box-row">
+        <div class="reveal">
+          <h3 class="box-title" data-i18n="box.title">In the box</h3>
+          <ul class="box-list">
+            <li data-i18n-html="box.i1"></li>
+            <li data-i18n-html="box.i2"></li>
+            <li data-i18n-html="box.i3"></li>
+            <li data-i18n-html="box.i4"></li>
+            <li data-i18n-html="box.i5"></li>
+          </ul>
+        </div>
+        <div class="trial-box reveal">
+          <div class="trial-label">&gt; ./free_trial</div>
+          <h3 class="trial-title" data-i18n="trial.title">Try it for free</h3>
+          <p class="trial-text" data-i18n="trial.text"></p>
+          <a href="https://app.aidevelopercards.com/app/?view=story&amp;chapter=prolog" class="btn-trial" data-i18n-html="trial.button">Try for free <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1513,22 +1684,26 @@
   <div class="marquee-strip" aria-hidden="true">
     <div class="marquee-track">
       <!-- Two copies for seamless loop -->
-      <div class="marquee-item"><span class="dot"></span> Vibe Prototyping</div>
-      <div class="marquee-item"><span class="dot"></span> Reverse Requirements</div>
+      <div class="marquee-item"><span class="dot"></span> Prompt Engineering</div>
       <div class="marquee-item"><span class="dot"></span> Context Engineering</div>
-      <div class="marquee-item"><span class="dot"></span> Multi-Agent Collaboration</div>
-      <div class="marquee-item"><span class="dot"></span> LLM Runbooks</div>
-      <div class="marquee-item"><span class="dot"></span> Self-Healing Systems</div>
-      <div class="marquee-item"><span class="dot"></span> AI Security Review</div>
-      <div class="marquee-item"><span class="dot"></span> Legacy Modernization</div>
-      <div class="marquee-item"><span class="dot"></span> Vibe Prototyping</div>
-      <div class="marquee-item"><span class="dot"></span> Reverse Requirements</div>
+      <div class="marquee-item"><span class="dot"></span> Agent Sandbox</div>
+      <div class="marquee-item"><span class="dot"></span> Safety Rails First</div>
+      <div class="marquee-item"><span class="dot"></span> Git Worktrees</div>
+      <div class="marquee-item"><span class="dot"></span> Agent Memory</div>
+      <div class="marquee-item"><span class="dot"></span> Dark Factory</div>
+      <div class="marquee-item"><span class="dot"></span> Token Efficiency</div>
+      <div class="marquee-item"><span class="dot"></span> Reward Hacking</div>
+      <div class="marquee-item"><span class="dot"></span> AI Penetration Testing</div>
+      <div class="marquee-item"><span class="dot"></span> Prompt Engineering</div>
       <div class="marquee-item"><span class="dot"></span> Context Engineering</div>
-      <div class="marquee-item"><span class="dot"></span> Multi-Agent Collaboration</div>
-      <div class="marquee-item"><span class="dot"></span> LLM Runbooks</div>
-      <div class="marquee-item"><span class="dot"></span> Self-Healing Systems</div>
-      <div class="marquee-item"><span class="dot"></span> AI Security Review</div>
-      <div class="marquee-item"><span class="dot"></span> Legacy Modernization</div>
+      <div class="marquee-item"><span class="dot"></span> Agent Sandbox</div>
+      <div class="marquee-item"><span class="dot"></span> Safety Rails First</div>
+      <div class="marquee-item"><span class="dot"></span> Git Worktrees</div>
+      <div class="marquee-item"><span class="dot"></span> Agent Memory</div>
+      <div class="marquee-item"><span class="dot"></span> Dark Factory</div>
+      <div class="marquee-item"><span class="dot"></span> Token Efficiency</div>
+      <div class="marquee-item"><span class="dot"></span> Reward Hacking</div>
+      <div class="marquee-item"><span class="dot"></span> AI Penetration Testing</div>
     </div>
   </div>
 
@@ -1575,7 +1750,7 @@
     <div class="features-grid" style="margin-top: 56px;">
 
       <div class="feature-cell reveal">
-        <img src="images/hero-neon-workspace.webp" alt="AI Developer Cards box in a developer workspace" class="feature-image feature-image-contain" loading="lazy" width="1916" height="821" />
+        <img src="images/cards.webp" alt="AI Developer Cards box and cards in an isometric view" class="feature-image feature-image-contain" loading="lazy" width="1672" height="941" />
         <div class="feature-body">
           <div class="feature-num">01 // tactile_box_set</div>
           <h3 class="feature-title display" data-i18n="features.f1.title">Large-format physical cards</h3>
@@ -1729,9 +1904,13 @@
         <span class="cta-perk" data-i18n="cta.perk3">In stock — dispatch no later than 7 working days after payment</span>
         <span class="cta-perk" data-i18n="cta.perk4">Delivery to addresses in Germany only</span>
       </div>
-      <a href="https://app.aidevelopercards.com/app/?view=payment" class="btn-primary display reveal" style="font-size: 15px; padding: 18px 48px;" data-i18n="cta.button">
-        Buy now – €79
-      </a>
+      <div class="cta-actions reveal">
+        <a href="https://app.aidevelopercards.com/app/?view=payment" class="btn-buy" data-i18n="cta.button">
+          Buy now – €79
+        </a>
+        <a href="https://app.aidevelopercards.com/app/?view=story&amp;chapter=prolog" class="btn-trial" data-i18n-html="trial.button">Try for free <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      </div>
+      <p class="buy-code cta-code reveal" data-i18n="buy.code">Got a discount code? Redeem it on the order page.</p>
       <p class="cta-note reveal" data-i18n-html="cta.note">
         Our <a href="https://app.aidevelopercards.com/legal/kaufbedingungen">purchase terms</a> (German) and <a href="https://app.aidevelopercards.com/legal/widerruf">withdrawal notice</a> apply. Payment via Stripe.
       </p>
@@ -1906,6 +2085,34 @@
     var TRANSLATIONS = {
       en: {
         '_title': 'AI Developer Cards \u2013 Distilled Methods for Modern Software Engineers',
+        'trial.button': "Try for free <span class=\"arrow\" aria-hidden=\"true\">&rarr;</span>",
+        'trial.title': "Try it for free first",
+        'trial.text': "Read and listen to the prologue and the first chapter of PRESS START as an audio drama. Try the Quest 0 cards in the companion app. All you need is a free account.",
+        'buy.code': "Got a discount code? Redeem it on the order page.",
+        'buy.price': "\u20ac79",
+        'buy.meta': "per box, final price<br>plus \u20ac6.90 DHL shipping \u00b7 delivery within Germany only",
+        'buy.button': "Buy now <span class=\"arrow\" aria-hidden=\"true\">&rarr;</span>",
+        'hero.more': "Which problems does it solve? <span class=\"arrow\">&rarr;</span>",
+        'benefits.title': "Your problem. Your card.",
+        'benefits.lead': "Every method solves a concrete problem from working with coding agents. Six examples from 45+ methods:",
+        'benefits.b1.problem': "The agent builds something other than what you meant.",
+        'benefits.b1.fix': "A clear task, the right context and a test criterion. You steer the agent instead of hoping.",
+        'benefits.b2.problem': "Nobody dares to touch the legacy system.",
+        'benefits.b2.fix': "Capture its behavior in executable tests before you change it. Then modernize step by step.",
+        'benefits.b3.problem': "An attacker finds the security hole first.",
+        'benefits.b3.fix': "An AI agent finds it before they do, confirms it and documents the attack path.",
+        'benefits.b4.problem': "One agent mistake causes lasting damage.",
+        'benefits.b4.fix': "You decide what the agent can read, write, run and reach. Mistakes stay cheap and reversible.",
+        'benefits.b5.problem': "The token bill gets out of hand.",
+        'benefits.b5.fix': "The right model, only the context it needs, the cache for repeated input. Costs stay under control.",
+        'benefits.b6.problem': "Every step waits for a human.",
+        'benefits.b6.fix': "Decide what agents do on their own and raise the level one step at a time, up to the software factory.",
+        'box.title': "In the box",
+        'box.i1': "<strong>56 large-format cards:</strong> 9 quests and 45+ methods from more than 100 workshops",
+        'box.i2': "Every method with sources, effort and a practical tip",
+        'box.i3': "Companion app with copy-ready prompts and the latest card versions",
+        'box.i4': "Alex's whole story, also as an audio drama",
+        'box.i5': "In German or English",
         'nav.cards': 'Cards',
         'nav.features': 'Features',
         'nav.quests': 'Quests',
@@ -1914,13 +2121,13 @@
         'nav.cta': 'Buy now',
         'cta.button': 'Buy now \u2013 \u20ac79',
         'hero.price': '\u20ac79 per box, final price, plus \u20ac6.90 DHL shipping per order. Delivery within Germany only.',
-        'hero.body': "<strong>For developers, team leads and trainers.</strong><br>9 quests and 45+ methods for building, modernizing and operating software with AI. Learn to give coding agents clear tasks and check their results.",
+        'hero.body': "<strong>For developers, team leads and trainers.</strong><br>Together with Alex, the hero of the story, you find out how to steer coding agents with prompt and context engineering. You modernize legacy systems and find security holes before an attacker does. A sandbox gives your agent a safe environment, and token efficiency keeps costs under control: from the first prompt to the software factory.",
         'hero.stat.quests': 'quests',
         'hero.stat.methods': 'methods',
         'hero.stat.workshops': 'workshops',
         'hero.stat.deck': 'card deck',
         'showcase.title': 'The deck.',
-        'showcase.hint': 'click to flip \u00b7 hover to inspect',
+        'showcase.hint': "cards from all 9 quests \u00b7 click to flip",
         'features.headline': 'Cheat codes that survived 100+ workshops.<br><span style="color: var(--text-dim); font-size: 0.7em; font-weight: 600;">Zero fluff.</span>',
         'features.f1.title': 'Large-format physical cards',
         'features.f1.desc': 'Premium card stock, oversized format. 9 quest cards and 45+ method cards covering every scenario from first prototype to production hardening.',
@@ -1987,6 +2194,34 @@
       },
       de: {
         '_title': 'AI Developer Cards \u2013 Destillierte Methoden f\u00fcr moderne Software-Engineers',
+        'trial.button': "Kostenlos testen <span class=\"arrow\" aria-hidden=\"true\">&rarr;</span>",
+        'trial.title': "Erst kostenlos testen",
+        'trial.text': "Lies und h\u00f6r den Prolog und das erste Kapitel von PRESS START als H\u00f6rspiel. Probier die Karten von Quest 0 in der Companion-App aus. Daf\u00fcr brauchst du nur ein kostenloses Konto.",
+        'buy.code': "Rabattcode? Den l\u00f6st du auf der Bestellseite ein.",
+        'buy.price': "79 \u20ac",
+        'buy.meta': "je Box, Endpreis<br>zzgl. 6,90 \u20ac DHL-Versand \u00b7 Lieferung nur innerhalb Deutschlands",
+        'buy.button': "Jetzt kaufen <span class=\"arrow\" aria-hidden=\"true\">&rarr;</span>",
+        'hero.more': "Welche Probleme l\u00f6st das? <span class=\"arrow\">&rarr;</span>",
+        'benefits.title': "Dein Problem. Deine Karte.",
+        'benefits.lead': "Jede Methode l\u00f6st ein konkretes Problem aus der Arbeit mit Coding-Agenten. Sechs Beispiele aus 45+ Methoden:",
+        'benefits.b1.problem': "Der Agent baut etwas anderes, als du gemeint hast.",
+        'benefits.b1.fix': "Klare Aufgabe, passender Kontext, ein Pr\u00fcfkriterium. Du steuerst den Agenten, statt zu hoffen.",
+        'benefits.b2.problem': "Keiner traut sich, das Altsystem anzufassen.",
+        'benefits.b2.fix': "Du h\u00e4ltst sein Verhalten vor der \u00c4nderung in ausf\u00fchrbaren Tests fest. Dann modernisierst du Schritt f\u00fcr Schritt.",
+        'benefits.b3.problem': "Die Sicherheitsl\u00fccke findet zuerst ein Angreifer.",
+        'benefits.b3.fix': "Ein KI-Agent findet sie vorher, best\u00e4tigt sie und dokumentiert den Angriffspfad.",
+        'benefits.b4.problem': "Ein Fehler des Agenten richtet bleibenden Schaden an.",
+        'benefits.b4.fix': "Du legst fest, was der Agent lesen, schreiben, ausf\u00fchren und erreichen darf. Fehler bleiben billig und r\u00fcckg\u00e4ngig zu machen.",
+        'benefits.b5.problem': "Die Token-Rechnung l\u00e4uft aus dem Ruder.",
+        'benefits.b5.fix': "Passendes Modell, nur n\u00f6tiger Kontext, Cache f\u00fcr wiederholte Eingaben. So hast du die Kosten im Griff.",
+        'benefits.b6.problem': "Jeder Schritt wartet auf einen Menschen.",
+        'benefits.b6.fix': "Du legst fest, was Agenten allein erledigen, und gehst Stufe f\u00fcr Stufe weiter bis zur Software Factory.",
+        'box.title': "In der Box",
+        'box.i1': "<strong>56 gro\u00dfformatige Karten:</strong> 9 Quests und 45+ Methoden aus mehr als 100 Workshops",
+        'box.i2': "Jede Methode mit Quellen, Aufwand und Praxistipp",
+        'box.i3': "Companion-App mit Prompts zum Kopieren und den neuesten Kartenversionen",
+        'box.i4': "Alex\u2019 ganze Geschichte, auch als H\u00f6rspiel",
+        'box.i5': "Auf Deutsch oder Englisch",
         'nav.cards': 'Karten',
         'nav.features': 'Features',
         'nav.quests': 'Quests',
@@ -1995,13 +2230,13 @@
         'nav.cta': 'Jetzt kaufen',
         'cta.button': 'Jetzt kaufen \u2013 79 \u20ac',
         'hero.price': '79 \u20ac je Box (Endpreis), zzgl. 6,90 \u20ac DHL-Versand pro Bestellung. Lieferung nur innerhalb Deutschlands.',
-        'hero.body': "<strong>Für Entwickler, Team Leads und Trainer.</strong><br>9 Quests und 45+ Methoden helfen dir, Software mit KI zu bauen, zu modernisieren und zu betreiben. Du lernst, Coding-Agenten klare Aufgaben zu geben und ihre Ergebnisse zu prüfen.",
+        'hero.body': "<strong>F\u00fcr Entwickler, Team Leads und Trainer.</strong><br>Gemeinsam mit Alex, dem Helden der Geschichte, findest du heraus, wie du Coding-Agenten mit Prompt- und Context-Engineering besser steuerst. Du modernisierst Altsysteme und findest Sicherheitsl\u00fccken, bevor es ein Angreifer tut. Mit einer Sandbox schaffst du eine sichere Umgebung und hast mit Token Efficiency die Kosten im Griff: vom ersten Prompt bis zur Software Factory.",
         'hero.stat.quests': 'Quests',
         'hero.stat.methods': 'Methoden',
         'hero.stat.workshops': 'Workshops',
         'hero.stat.deck': 'Kartendeck',
         'showcase.title': 'Das Deck.',
-        'showcase.hint': 'Klicken zum Umdrehen \u00b7 Hover zum Inspizieren',
+        'showcase.hint': "Karten aus allen 9 Quests \u00b7 Klicken zum Umdrehen",
         'features.headline': 'Cheat Codes, die 100+ Workshops überlebt haben.<br><span style="color: var(--text-dim); font-size: 0.7em; font-weight: 600;">Zero Fluff.</span>',
         'features.f1.title': 'Physische Karten im Gro\u00dfformat',
         'features.f1.desc': 'Premium-Karton, \u00dcberformat. 9 Quest-Karten und 45+ Methoden-Karten f\u00fcr jedes Szenario \u2014 vom ersten Prototyp bis zum Production Hardening.',
@@ -2092,6 +2327,8 @@
         if (t[key] !== undefined) el.innerHTML = t[key];
       });
 
+      if (window.updateDeckLanguage) window.updateDeckLanguage();
+
       // Update active button
       document.querySelectorAll('.lang-btn').forEach(function(btn) {
         btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
@@ -2112,14 +2349,29 @@
     });
 
     // ── Card data ────────────────────────────────────────────────
+    // Current print renders (no bleed, rounded corners), one set per language.
     const CARDS = [
-      { id: '0_AI_Prototyping', title: "AI Prototyping", front: 'cards/ai-prototyping_en_v1.5_front-rounded.webp', back: 'cards/ai-prototyping_en_v1.5_back-rounded.webp' },
-      { id: '0a_Prompt_Engineering', title: "Prompt Engineering", front: 'cards/prompt-engineering_en_v1.3_front-rounded.webp', back: 'cards/prompt-engineering_en_v1.3_back-rounded.webp' },
-      { id: '0b_Context_Engineering', title: "Context Engineering", front: 'cards/context-engineering_en_v1.1_front-rounded.webp', back: 'cards/context-engineering_en_v1.1_back-rounded.webp' },
-      { id: '0c_Model_Selection', title: "Model Selection", front: 'cards/model-selection_en_v1.1_front-rounded.webp', back: 'cards/model-selection_en_v1.1_back-rounded.webp' },
-      { id: '0d_Multimodal_App_Generators', title: "App Generators", front: 'cards/app-generators_en_v1.1_front-rounded.webp', back: 'cards/app-generators_en_v1.1_back-rounded.webp' },
-      { id: '0e_AI_Coding_Assistents', title: "Coding Assistants", front: 'cards/coding-assistants_en_v1.1_front-rounded.webp', back: 'cards/coding-assistants_en_v1.1_back-rounded.webp' },
+      { id: '0a', title: "Prompt Engineering" },
+      { id: '0b', title: "Context Engineering" },
+      { id: '1b', title: "Requirements Interview" },
+      { id: '2b', title: "Agent Sandbox" },
+      { id: '3c', title: "Safety Rails First" },
+      { id: '4b', title: "Git Worktrees" },
+      { id: '5c', title: "Agent Memory" },
+      { id: '6a', title: "Dark Factory" },
+      { id: '6e', title: "Token Efficiency" },
+      { id: '7d', title: "Reward Hacking" },
+      { id: '8a', title: "Lethal Trifecta" },
+      { id: '8c', title: "AI Penetration Testing" },
     ];
+    function deckLang() { return document.documentElement.getAttribute('data-lang') === 'de' ? 'de' : 'en'; }
+    function cardSrc(card, side) { return 'cards/deck-' + card.id + '-' + deckLang() + '-' + side + '.webp'; }
+    window.updateDeckLanguage = function () {
+      document.querySelectorAll('img[data-card]').forEach(function (img) {
+        var card = CARDS[+img.getAttribute('data-card')];
+        img.src = cardSrc(card, img.getAttribute('data-side'));
+      });
+    };
 
     // ── Desktop fan spread ───────────────────────────────────────
     function buildDeckSpread() {
@@ -2128,13 +2380,14 @@
       if (!spread) return;
       const n = CARDS.length;
       const totalAngle = 36; // degrees from first to last
+      const spreadWidth = Math.min(n > 8 ? 860 : 700, window.innerWidth - 480);
       const spreadRadius = 600;
 
       CARDS.forEach((card, i) => {
         const fraction = n > 1 ? i / (n - 1) : 0.5;
         const angle = -totalAngle / 2 + fraction * totalAngle;
-        const xOffset = (fraction - 0.5) * 700;
-        const yOffset = Math.abs(fraction - 0.5) * 80;
+        const xOffset = (fraction - 0.5) * spreadWidth;
+        const yOffset = Math.abs(fraction - 0.5) * (n > 8 ? 110 : 80);
 
         const el = document.createElement('div');
         el.className = 'deck-card';
@@ -2145,10 +2398,10 @@
         el.innerHTML = `
           <div class="deck-card-inner">
             <div class="deck-card-face">
-              <img src="${card.front}" alt="${card.title} — AI Developer Card front" loading="lazy" width="1860" height="2622">
+              <img data-card="${i}" data-side="front" src="${cardSrc(card, 'front')}" alt="${card.title} — AI Developer Card front" loading="lazy" width="640" height="902">
             </div>
             <div class="deck-card-face deck-card-back-face">
-              <img src="${card.back}" alt="${card.title} — AI Developer Card back" loading="lazy" width="1860" height="2622">
+              <img data-card="${i}" data-side="back" src="${cardSrc(card, 'back')}" alt="${card.title} — AI Developer Card back" loading="lazy" width="640" height="902">
             </div>
           </div>
         `;
@@ -2180,16 +2433,16 @@
       const inner = document.getElementById('cardScrollInner');
       if (!inner) return;
 
-      CARDS.forEach(card => {
+      CARDS.forEach((card, i) => {
         const el = document.createElement('div');
         el.className = 'scroll-card';
         el.innerHTML = `
           <div class="scroll-card-inner">
             <div class="scroll-card-face">
-              <img src="${card.front}" alt="${card.title} — AI Developer Card front" loading="lazy" width="1860" height="2622">
+              <img data-card="${i}" data-side="front" src="${cardSrc(card, 'front')}" alt="${card.title} — AI Developer Card front" loading="lazy" width="640" height="902">
             </div>
             <div class="scroll-card-face scroll-card-back">
-              <img src="${card.back}" alt="${card.title} — AI Developer Card back" loading="lazy" width="1860" height="2622">
+              <img data-card="${i}" data-side="back" src="${cardSrc(card, 'back')}" alt="${card.title} — AI Developer Card back" loading="lazy" width="640" height="902">
             </div>
           </div>
         `;
