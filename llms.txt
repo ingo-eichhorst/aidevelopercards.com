@@ -1,6 +1,6 @@
 # AI Developer Cards
 
-> AI Developer Cards is a physical card deck and companion app with 45+ methods across 9 quests for AI-assisted software development. Created by Ingo Eichhorst and Ralf D. Mueller from insights gathered across 100+ developer workshops in Europe.
+> AI Developer Cards is a physical card deck and companion app with 45+ methods across 9 quests for AI-assisted software development. Created by Ingo Eichhorst from insights gathered across 100+ developer workshops in Europe.
 
 ## About
 AI Developer Cards teaches modern software engineers how to build, modernize, and ship software using AI coding agents, prompt engineering patterns, and structured development methodologies. Developed from insights gathered across 100+ developer workshops. The deck covers methodologies from vibe prototyping and prompt engineering to multi-agent coding and AI software hardening.
@@ -32,18 +32,13 @@ AI Developer Cards teaches modern software engineers how to build, modernize, an
   - LinkedIn: https://www.linkedin.com/in/ingo-eichhorst-4354aa153
   - GitHub: https://github.com/ingo-eichhorst
 
-- Ralf D. Mueller: Software architect, arc42 template maintainer, and docToolchain creator. Co-host of Software-Architektur.TV and CPSA-A certified trainer at socreatory. Published in iX Magazine on AI in software architecture. 25+ years in software development.
-  - docToolchain: https://doctoolchain.org
-  - arc42: https://arc42.org
-  - Software-Architektur.TV: https://software-architektur.tv
-
 ## FAQ
 
 **Q: I already use AI coding tools every day — what am I actually missing?**
 A: Most developers have mastered the basics: autocomplete, Q&A, simple refactoring. What breaks down is knowing which method to reach for at each stage — when to vibe-prototype vs. harden production code, how to engineer context for consistent results, how to chain methods across a full workflow. AI Developer Cards map 45+ methods across 9 progression stages, distilled from 100+ workshops, so you always know the right move — not just the right prompt.
 
 **Q: What did running 100+ developer workshops reveal?**
-A: A consistent pattern: developers kept reinventing the same mental models from scratch. After 100+ AI coding workshops across Europe, Ingo Eichhorst and Ralf D. Mueller noticed that the gap wasn't in AI capability — it was in structured methodology. Most teams got stuck cycling between basic autocomplete and ad-hoc prompting with no clear progression. That insight became the blueprint for the 9 quests and 45+ methods in the deck.
+A: A consistent pattern: developers kept reinventing the same mental models from scratch. After 100+ AI coding workshops across Europe, Ingo Eichhorst noticed that the gap wasn't in AI capability — it was in structured methodology. Most teams got stuck cycling between basic autocomplete and ad-hoc prompting with no clear progression. That insight became the blueprint for the 9 quests and 45+ methods in the deck.
 
 **Q: What AI coding methods do the cards cover?**
 A: The deck covers 45+ methods across 9 quests: vibe prototyping, greenfield MVP development, AI-enabled systems, production hardening, legacy modernization, agentic coding, multi-agent coding, reinforcement loops, and AI software hardening. Each method card includes specific prompts, patterns, and mental models for applying AI tools in real development scenarios.
@@ -63,4 +58,4 @@ A: The deck is available now in German or English. One box costs €79, final pr
 - Buy: https://app.aidevelopercards.com/app/?view=payment
 
 ## License
-Content on this page is licensed under CC BY 4.0. Attribution: AI Developer Cards by Ingo Eichhorst and Ralf D. Mueller / Better Be Great (https://betterbegreat.com).
+Content on this page is licensed under CC BY 4.0. Attribution: AI Developer Cards by Ingo Eichhorst / Better Be Great (https://betterbegreat.com).

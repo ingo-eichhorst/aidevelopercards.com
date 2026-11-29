@@ -54,9 +54,6 @@
         "founder": [
           {
             "@id": "https://aidevelopercards.com/#ingo-eichhorst"
-          },
-          {
-            "@id": "https://aidevelopercards.com/#ralf-d-mueller"
           }
         ]
       },
@@ -82,29 +79,6 @@
           "@id": "https://aidevelopercards.com/#organization"
         },
         "image": "https://aidevelopercards.com/images/author.webp"
-      },
-      {
-        "@type": "Person",
-        "@id": "https://aidevelopercards.com/#ralf-d-mueller",
-        "name": "Ralf D. Mueller",
-        "jobTitle": "Software Architect",
-        "description": "Software architect, arc42 and docToolchain creator, and GenAI pioneer. Co-host of Software-Architektur.TV and CPSA-A certified trainer at socreatory. 25+ years in software development, bridging architecture documentation and modern AI-assisted workflows.",
-        "sameAs": [
-          "https://doctoolchain.org",
-          "https://arc42.org",
-          "https://software-architektur.tv"
-        ],
-        "knowsAbout": [
-          "Software architecture",
-          "Documentation as Code",
-          "arc42",
-          "Generative AI",
-          "docToolchain"
-        ],
-        "affiliation": {
-          "@id": "https://aidevelopercards.com/#organization"
-        },
-        "image": "https://aidevelopercards.com/images/ralf.webp"
       },
       {
         "@type": "WebPage",
@@ -174,7 +148,7 @@
             "name": "What did running 100+ developer workshops reveal?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A consistent pattern: developers kept reinventing the same mental models from scratch. After 100+ AI coding workshops across Europe, Ingo Eichhorst and Ralf D. Mueller noticed that the gap wasn't in AI capability — it was in structured methodology. Most teams got stuck cycling between basic autocomplete and ad-hoc prompting with no clear progression. That insight became the blueprint for the 9 quests and 45+ methods in the deck."
+              "text": "A consistent pattern: developers kept reinventing the same mental models from scratch. After 100+ AI coding workshops across Europe, Ingo Eichhorst noticed that the gap wasn't in AI capability — it was in structured methodology. Most teams got stuck cycling between basic autocomplete and ad-hoc prompting with no clear progression. That insight became the blueprint for the 9 quests and 45+ methods in the deck."
             }
           },
           {
@@ -1411,6 +1385,24 @@
       #hero .hero-price-meta { font-size: 11px; }
     }
 
+    #testimonials { padding: 96px 0; border-bottom: 1px solid var(--border); }
+    .quote-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); margin-top: 48px; }
+    .quote { margin: 0; background: var(--bg); padding: 36px 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+    .quote-text { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 21px; line-height: 1.4; color: var(--text); }
+    .quote-text::before { content: '\201E'; color: var(--green); }
+    .quote-text::after { content: '\201C'; color: var(--green); }
+    html[lang="en"] .quote-text::before { content: '\201C'; }
+    html[lang="en"] .quote-text::after { content: '\201D'; }
+    .quote-who { font-size: 12px; line-height: 1.6; letter-spacing: 0.02em; color: var(--text-dim); }
+    .quote-who b { color: var(--green); font-weight: 700; }
+    .quote-note { margin-top: 16px; font-size: 12px; color: var(--text-xdim); }
+    .quote-note:empty { display: none; }
+    @media (max-width: 760px) {
+      #testimonials { padding: 64px 0; }
+      .quote-grid { grid-template-columns: 1fr; }
+      .quote { padding: 24px 20px; }
+      .quote-text { font-size: 19px; }
+    }
     #benefits { padding: 96px 0; border-bottom: 1px solid var(--border); }
     .benefits-title { font-family: var(--font-display); font-weight: 800; font-size: clamp(32px, 5vw, 60px); line-height: 1; letter-spacing: -0.02em; }
     .benefits-lead { margin-top: 20px; max-width: 640px; font-size: 15px; line-height: 1.8; color: var(--text-dim); }
@@ -1476,7 +1468,7 @@
   <noscript>
     <div>
       <h1>AI Developer Cards — build better software with AI</h1>
-      <p><strong>AI Developer Cards</strong> is a card deck and companion app by Ingo Eichhorst and Ralf D. Mueller. Developers use the methods on their own tasks. Team leads use them to establish shared practices. Trainers use them for workshops. The deck covers 45+ methods in nine quests, from prototypes to production. It draws on experience from 100+ developer workshops.</p>
+      <p><strong>AI Developer Cards</strong> is a card deck and companion app by Ingo Eichhorst. Developers use the methods on their own tasks. Team leads use them to establish shared practices. Trainers use them for workshops. The deck covers 45+ methods in nine quests, from prototypes to production. It draws on experience from 100+ developer workshops.</p>
       <h2>9 Quests, 45+ Methods</h2>
       <ul>
         <li>Q0: AI Prototyping (5 methods) — Build a prototype with AI. Check what the tools can do and where you need to decide.</li>
@@ -1489,14 +1481,13 @@
         <li>Q7: Reinforcement Improvement (5 methods) — Use previous agent runs and measured feedback to improve rules, skills, and checks.</li>
         <li>Q8: AI Software Hardening (5 methods) — Limit dangerous agent actions. Prepare controls, audits, incident response, and safe changes.</li>
       </ul>
-      <h2>Authors</h2>
+      <h2>Author</h2>
       <p>Ingo Eichhorst: AI architect, CTO, and engineering trainer. Beta tester for GitHub Copilot and GPT-3 in 2021. Delivered 100+ AI developer workshops across Europe. Speaker at betterCode(), AI Camp and IT-Tage. Website: https://ingo-eichhorst.de</p>
-      <p>Ralf D. Mueller: Software architect, creator of docToolchain and arc42 template maintainer. Co-host of Software-Architektur.TV and CPSA-A certified trainer at socreatory. Published in iX Magazine on AI in software architecture. Websites: https://doctoolchain.org, https://arc42.org, https://software-architektur.tv</p>
       <h2>Frequently Asked Questions</h2>
       <h3>I already use AI coding tools every day — what am I actually missing?</h3>
       <p>Most developers have mastered the basics: autocomplete, Q&amp;A, simple refactoring. What breaks down is knowing which method to reach for at each stage — when to vibe-prototype vs. harden production code, how to engineer context for consistent results, how to chain methods across a full workflow. AI Developer Cards map 45+ methods across 9 progression stages, distilled from 100+ workshops, so you always know the right move — not just the right prompt.</p>
       <h3>What did running 100+ developer workshops reveal?</h3>
-      <p>A consistent pattern: developers kept reinventing the same mental models from scratch. After 100+ AI coding workshops across Europe, Ingo Eichhorst and Ralf D. Mueller noticed that the gap wasn't in AI capability — it was in structured methodology. Most teams got stuck cycling between basic autocomplete and ad-hoc prompting with no clear progression. That insight became the blueprint for the 9 quests and 45+ methods in the deck.</p>
+      <p>A consistent pattern: developers kept reinventing the same mental models from scratch. After 100+ AI coding workshops across Europe, Ingo Eichhorst noticed that the gap wasn't in AI capability — it was in structured methodology. Most teams got stuck cycling between basic autocomplete and ad-hoc prompting with no clear progression. That insight became the blueprint for the 9 quests and 45+ methods in the deck.</p>
       <h3>What AI coding methods do the cards cover?</h3>
       <p>The deck covers 45+ methods across 9 quests: AI Prototyping, Spec Driven Development, Agentic Coding, Legacy Modernization, Multi-Agent Coding, Harness Engineering, Software Factories, Reinforcement Improvement, and AI Software Hardening. Each method card includes specific prompts, patterns, and mental models for applying AI tools in real development scenarios.</p>
       <h3>Who are AI Developer Cards for?</h3>
@@ -1519,7 +1510,7 @@
           <li><a href="#showcase" data-i18n="nav.cards">Cards</a></li>
           <li><a href="#features" data-i18n="nav.features">Features</a></li>
           <li><a href="#quests" data-i18n="nav.quests">Quests</a></li>
-          <li><a href="#author" data-i18n="nav.authors">Authors</a></li>
+          <li><a href="#author" data-i18n="nav.authors">Author</a></li>
           <li><a href="/app" data-i18n="nav.app">App</a></li>
         </ul>
       </nav>
@@ -1540,7 +1531,7 @@
         <li><a href="#showcase" data-i18n="nav.cards">Cards</a></li>
         <li><a href="#features" data-i18n="nav.features">Features</a></li>
         <li><a href="#quests" data-i18n="nav.quests">Quests</a></li>
-        <li><a href="#author" data-i18n="nav.authors">Authors</a></li>
+        <li><a href="#author" data-i18n="nav.authors">Author</a></li>
         <li><a href="/app" data-i18n="nav.app">App</a></li>
         <li><a href="https://app.aidevelopercards.com/app/?view=payment" data-i18n="nav.cta">Buy now</a></li>
       </ul>
@@ -1885,6 +1876,27 @@
     </div>
   </section>
 
+  <!-- ── TESTIMONIALS ──────────────────────────────────────────── -->
+  <section id="testimonials" aria-labelledby="testimonials-title">
+    <div class="container">
+      <div class="section-label reveal">
+        <span class="section-num">&gt;</span> cat feedback.log
+      </div>
+      <h2 id="testimonials-title" class="benefits-title reveal" data-i18n="testimonials.title">Early feedback.</h2>
+      <div class="quote-grid">
+        <figure class="quote reveal">
+          <blockquote class="quote-text" data-i18n="testimonials.q1">I've started playing through the story of your AI Developer Cards. I've only made it to Model Selection so far, but I'm already thrilled. It turned out really great!</blockquote>
+          <figcaption class="quote-who"><b>Jochen Kraushaar</b> <span data-i18n="testimonials.q1.source">· LinkedIn message</span></figcaption>
+        </figure>
+        <figure class="quote reveal reveal-delay-1">
+          <blockquote class="quote-text" data-i18n="testimonials.q2">Thank you, Ingo, for the attention to detail you put into the cards. The cards are great, and the audiobook is perfect for going deeper into the topics on the side!</blockquote>
+          <figcaption class="quote-who"><b>Ralf D. Müller</b> <span data-i18n="testimonials.q2.source">· creator of docToolchain and Ingo's workshop partner · LinkedIn comment</span></figcaption>
+        </figure>
+      </div>
+      <p class="quote-note reveal" data-i18n="testimonials.note">Quotes translated from German.</p>
+    </div>
+  </section>
+
   <!-- ── CTA ───────────────────────────────────────────────────── -->
   <section id="cta">
     <div class="cta-glow"></div>
@@ -1961,47 +1973,6 @@
           </div>
         </div>
       </div>
-
-      <hr class="author-divider" />
-
-      <div class="author-grid author-grid--reverse">
-        <div class="author-image-wrap reveal">
-          <img src="images/ralf.webp" alt="Ralf D. Müller" class="author-image" loading="lazy" width="336" height="311" />
-          <div class="author-image-label">
-            <div class="author-name-tag">ralf_d_mueller // software_architect</div>
-          </div>
-        </div>
-        <div class="author-content reveal reveal-delay-1">
-          <div class="section-label">&gt; cat bio_ralf.txt</div>
-          <h2 class="author-headline display" data-i18n-html="author2.headline">25+ years.<br>Docs as Code.</h2>
-          <p class="author-bio" data-i18n="author2.bio">
-            Software architect, arc42 &amp; docToolchain creator, and GenAI pioneer.
-            Co-host of Software-Architektur.TV and CPSA-A certified trainer at socreatory.
-            After 25+ years in software development, Ralf bridges the gap between
-            architecture documentation and modern AI-assisted workflows &mdash; teaching
-            teams to speak the same language as their LLMs through semantic anchors.
-          </p>
-          <div class="author-creds">
-            <div class="author-cred">
-              <span class="cred-icon">&rarr;</span>
-              <span data-i18n="author2.cred1">Creator of docToolchain &amp; arc42 template maintainer</span>
-            </div>
-            <div class="author-cred">
-              <span class="cred-icon">&rarr;</span>
-              <span data-i18n="author2.cred2">Co-host Software-Architektur.TV &amp; GenAI trainer at socreatory</span>
-            </div>
-            <div class="author-cred">
-              <span class="cred-icon">&rarr;</span>
-              <span data-i18n="author2.cred3">Published in iX Magazine on AI in software architecture</span>
-            </div>
-          </div>
-          <div class="author-links">
-            <a href="https://doctoolchain.org" target="_blank" rel="noopener noreferrer" class="author-link">doctoolchain</a>
-            <a href="https://arc42.org" target="_blank" rel="noopener noreferrer" class="author-link">arc42</a>
-            <a href="https://software-architektur.tv" target="_blank" rel="noopener noreferrer" class="author-link">software-architektur.tv</a>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -2022,7 +1993,7 @@
         </div>
         <div class="faq-item reveal">
           <h3 class="faq-q" data-i18n="faq.q2">What did running 100+ developer workshops reveal?</h3>
-          <p class="faq-a" data-i18n="faq.a2">A consistent pattern: developers kept reinventing the same mental models from scratch. After 100+ AI coding workshops across Europe, Ingo Eichhorst and Ralf D. Mueller noticed that the gap wasn't in AI capability — it was in structured methodology. Most teams got stuck cycling between basic autocomplete and ad-hoc prompting with no clear progression. That insight became the blueprint for the 9 quests and 45+ methods in the deck.</p>
+          <p class="faq-a" data-i18n="faq.a2">A consistent pattern: developers kept reinventing the same mental models from scratch. After 100+ AI coding workshops across Europe, Ingo Eichhorst noticed that the gap wasn't in AI capability — it was in structured methodology. Most teams got stuck cycling between basic autocomplete and ad-hoc prompting with no clear progression. That insight became the blueprint for the 9 quests and 45+ methods in the deck.</p>
         </div>
         <div class="faq-item reveal">
           <h3 class="faq-q" data-i18n="faq.q3">What AI coding methods do the cards cover?</h3>
@@ -2093,6 +2064,12 @@
         'buy.meta': "per box, final price<br>plus \u20ac6.90 DHL shipping \u00b7 delivery within Germany only",
         'buy.button': "Buy now <span class=\"arrow\" aria-hidden=\"true\">&rarr;</span>",
         'hero.more': "Which problems does it solve? <span class=\"arrow\">&rarr;</span>",
+        'testimonials.title': "Early feedback.",
+        'testimonials.q1': "I've started playing through the story of your AI Developer Cards. I've only made it to Model Selection so far, but I'm already thrilled. It turned out really great!",
+        'testimonials.q1.source': "\u00b7 LinkedIn message",
+        'testimonials.q2': "Thank you, Ingo, for the attention to detail you put into the cards. The cards are great, and the audiobook is perfect for going deeper into the topics on the side!",
+        'testimonials.q2.source': "\u00b7 creator of docToolchain and Ingo's workshop partner \u00b7 LinkedIn comment",
+        'testimonials.note': "Quotes translated from German.",
         'benefits.title': "Your problem. Your card.",
         'benefits.lead': "Every method solves a concrete problem from working with coding agents. Six examples from 45+ methods:",
         'benefits.b1.problem': "The agent builds something other than what you meant.",
@@ -2116,7 +2093,7 @@
         'nav.cards': 'Cards',
         'nav.features': 'Features',
         'nav.quests': 'Quests',
-        'nav.authors': 'Authors',
+        'nav.authors': 'Author',
         'nav.app': 'App',
         'nav.cta': 'Buy now',
         'cta.button': 'Buy now \u2013 \u20ac79',
@@ -2169,20 +2146,15 @@
         'author1.cred1': '100+ AI developer workshops delivered across Europe',
         'author1.cred2': 'Open-source contributor & university lecturer',
         'author1.cred3': 'Speaker at betterCode(), AI Camp & IT-Tage',
-        'author2.headline': '25+ years.<br>Docs as Code.',
-        'author2.bio': 'Software architect, arc42 & docToolchain creator, and GenAI pioneer. Co-host of Software-Architektur.TV and CPSA-A certified trainer at socreatory. After 25+ years in software development, Ralf bridges the gap between architecture documentation and modern AI-assisted workflows \u2014 teaching teams to speak the same language as their LLMs through semantic anchors.',
-        'author2.cred1': 'Creator of docToolchain & arc42 template maintainer',
-        'author2.cred2': 'Co-host Software-Architektur.TV & GenAI trainer at socreatory',
-        'author2.cred3': 'Published in iX Magazine on AI in software architecture',
         'footer.copy': '&gt; &copy; <span id="year">' + new Date().getFullYear() + '</span> <a href="https://betterbegreat.com" target="_blank" rel="noopener noreferrer">better_be_great</a>. All rights reserved.',
         'footer.privacy': './privacy',
         'footer.impressum': './impressum',
-        'about.def': "<strong>AI Developer Cards</strong> is a card deck and companion app by Ingo Eichhorst and Ralf D. Mueller. Developers use the methods on their own tasks. Team leads use them to establish shared practices. Trainers use them for workshops. The deck covers 45+ methods in nine quests, from prototypes to production. It draws on experience from 100+ developer workshops.",
+        'about.def': "<strong>AI Developer Cards</strong> is a card deck and companion app by Ingo Eichhorst. Developers use the methods on their own tasks. Team leads use them to establish shared practices. Trainers use them for workshops. The deck covers 45+ methods in nine quests, from prototypes to production. It draws on experience from 100+ developer workshops.",
         'faq.title': 'Frequently Asked Questions',
         'faq.q1': 'I already use AI coding tools every day — what am I actually missing?',
         'faq.a1': 'Most developers have mastered the basics: autocomplete, Q&A, simple refactoring. What breaks down is knowing which method to reach for at each stage — when to vibe-prototype vs. harden production code, how to engineer context for consistent results, how to chain methods across a full workflow. AI Developer Cards map 45+ methods across 9 progression stages, distilled from 100+ workshops, so you always know the right move — not just the right prompt.',
         'faq.q2': 'What did running 100+ developer workshops reveal?',
-        'faq.a2': 'A consistent pattern: developers kept reinventing the same mental models from scratch. After 100+ AI coding workshops across Europe, Ingo Eichhorst and Ralf D. Mueller noticed that the gap wasn\'t in AI capability — it was in structured methodology. Most teams got stuck cycling between basic autocomplete and ad-hoc prompting with no clear progression. That insight became the blueprint for the 9 quests and 45+ methods in the deck.',
+        'faq.a2': 'A consistent pattern: developers kept reinventing the same mental models from scratch. After 100+ AI coding workshops across Europe, Ingo Eichhorst noticed that the gap wasn\'t in AI capability — it was in structured methodology. Most teams got stuck cycling between basic autocomplete and ad-hoc prompting with no clear progression. That insight became the blueprint for the 9 quests and 45+ methods in the deck.',
         'faq.q3': 'What AI coding methods do the cards cover?',
         'faq.a3': 'The deck covers 45+ methods across 9 quests: AI Prototyping, Spec Driven Development, Agentic Coding, Legacy Modernization, Multi-Agent Coding, Harness Engineering, Software Factories, Reinforcement Improvement, and AI Software Hardening. Each method card includes specific prompts, patterns, and mental models for applying AI tools in real development scenarios.',
         'faq.q4': 'Who are AI Developer Cards for?',
@@ -2202,6 +2174,12 @@
         'buy.meta': "je Box, Endpreis<br>zzgl. 6,90 \u20ac DHL-Versand \u00b7 Lieferung nur innerhalb Deutschlands",
         'buy.button': "Jetzt kaufen <span class=\"arrow\" aria-hidden=\"true\">&rarr;</span>",
         'hero.more': "Welche Probleme l\u00f6st das? <span class=\"arrow\">&rarr;</span>",
+        'testimonials.title': "Erste Stimmen.",
+        'testimonials.q1': "Ich habe angefangen, die Story eurer AI Developer Cards durchzuspielen. Ich bin zwar erst bis zur Model Selection gekommen, aber jetzt schon schwer begeistert. Das ist echt toll geworden!",
+        'testimonials.q1.source': "\u00b7 per LinkedIn-Nachricht",
+        'testimonials.q2': "Danke Ingo f\u00fcr die Liebe zum Detail, die Du in die Karten gesteckt hast. Die Karten sind super und das H\u00f6rbuch ist klasse, um die Themen nebenbei zu vertiefen!",
+        'testimonials.q2.source': "\u00b7 docToolchain-Gr\u00fcnder und Ingos Workshop-Partner \u00b7 Kommentar auf LinkedIn",
+        'testimonials.note': "",
         'benefits.title': "Dein Problem. Deine Karte.",
         'benefits.lead': "Jede Methode l\u00f6st ein konkretes Problem aus der Arbeit mit Coding-Agenten. Sechs Beispiele aus 45+ Methoden:",
         'benefits.b1.problem': "Der Agent baut etwas anderes, als du gemeint hast.",
@@ -2225,7 +2203,7 @@
         'nav.cards': 'Karten',
         'nav.features': 'Features',
         'nav.quests': 'Quests',
-        'nav.authors': 'Autoren',
+        'nav.authors': 'Autor',
         'nav.app': 'App',
         'nav.cta': 'Jetzt kaufen',
         'cta.button': 'Jetzt kaufen \u2013 79 \u20ac',
@@ -2278,20 +2256,15 @@
         'author1.cred1': '100+ KI-Entwickler-Workshops in ganz Europa',
         'author1.cred2': 'Open-Source-Contributor & Hochschuldozent',
         'author1.cred3': 'Speaker bei betterCode(), AI Camp & IT-Tage',
-        'author2.headline': '25+ Jahre.<br>Docs as Code.',
-        'author2.bio': 'Software-Architekt, arc42- & docToolchain-Entwickler und GenAI-Pionier. Co-Host von Software-Architektur.TV und CPSA-A-zertifizierter Trainer bei socreatory. Nach 25+ Jahren in der Softwareentwicklung schl\u00e4gt Ralf die Br\u00fccke zwischen Architekturdokumentation und modernen KI-gest\u00fctzten Workflows \u2014 und bringt Teams bei, die gleiche Sprache wie ihre LLMs zu sprechen.',
-        'author2.cred1': 'Entwickler von docToolchain & arc42-Template-Maintainer',
-        'author2.cred2': 'Co-Host Software-Architektur.TV & GenAI-Trainer bei socreatory',
-        'author2.cred3': 'Ver\u00f6ffentlichungen im iX-Magazin zu KI in der Software-Architektur',
         'footer.copy': '&gt; &copy; <span id="year">' + new Date().getFullYear() + '</span> <a href="https://betterbegreat.com" target="_blank" rel="noopener noreferrer">better_be_great</a>. Alle Rechte vorbehalten.',
         'footer.privacy': './datenschutz',
         'footer.impressum': './impressum',
-        'about.def': "<strong>AI Developer Cards</strong> ist ein Kartendeck mit Companion App von Ingo Eichhorst und Ralf D. Mueller. Entwickler wenden die Methoden auf eigene Aufgaben an. Team Leads schaffen damit gemeinsame Arbeitsweisen. Trainer nutzen die Karten für Workshops. Das Deck umfasst 45+ Methoden in neun Quests, vom Prototyp bis zum Produktionsbetrieb. Es bündelt Erfahrungen aus über 100 Entwickler-Workshops.",
+        'about.def': "<strong>AI Developer Cards</strong> ist ein Kartendeck mit Companion App von Ingo Eichhorst. Entwickler wenden die Methoden auf eigene Aufgaben an. Team Leads schaffen damit gemeinsame Arbeitsweisen. Trainer nutzen die Karten für Workshops. Das Deck umfasst 45+ Methoden in neun Quests, vom Prototyp bis zum Produktionsbetrieb. Es bündelt Erfahrungen aus über 100 Entwickler-Workshops.",
         'faq.title': 'H\u00e4ufig gestellte Fragen',
         'faq.q1': 'Ich nutze KI-Tools täglich — was fehlt mir wirklich?',
         'faq.a1': 'Die meisten Entwickler beherrschen die Grundlagen: Autovervollständigung, Q&A, einfache Refaktorierung. Was fehlt, ist das Wissen, welche Methode in welcher Phase greift — wann Vibe Prototyping passt, wann Production Hardening nötig ist, wie man Kontext für konsistente Ergebnisse engineert und Methoden über den gesamten Workflow verkettet. Die AI Developer Cards bilden 45+ Methoden in 9 Progressionsstufen ab, destilliert aus 100+ Workshops — damit du immer den richtigen Zug kennst, nicht nur den richtigen Prompt.',
         'faq.q2': 'Was haben 100+ Developer-Workshops über KI-Coding enthüllt?',
-        'faq.a2': 'Ein wiederkehrendes Muster: Entwickler erfanden immer wieder dieselben mentalen Modelle von Grund auf. Nach 100+ KI-Coding-Workshops in Europa erkannten Ingo Eichhorst und Ralf D. Mueller, dass das Problem nicht in der KI-Fähigkeit lag — sondern in fehlender Methodik. Die meisten Teams blieben zwischen einfachem Autocomplete und Ad-hoc-Prompting stecken, ohne klare Progression. Dieses Muster wurde zur Blaupause für die 9 Quests und 45+ Methoden des Decks.',
+        'faq.a2': 'Ein wiederkehrendes Muster: Entwickler erfanden immer wieder dieselben mentalen Modelle von Grund auf. Nach 100+ KI-Coding-Workshops in Europa erkannte Ingo Eichhorst, dass das Problem nicht in der KI-Fähigkeit lag — sondern in fehlender Methodik. Die meisten Teams blieben zwischen einfachem Autocomplete und Ad-hoc-Prompting stecken, ohne klare Progression. Dieses Muster wurde zur Blaupause für die 9 Quests und 45+ Methoden des Decks.',
         'faq.q3': 'Welche KI-Coding-Methoden werden abgedeckt?',
         'faq.a3': 'Das Deck umfasst 45+ Methoden in 9 Quests: AI Prototyping, Spec Driven Development, Agentic Coding, Legacy Modernization, Multi-Agent Coding, Harness Engineering, Software Factories, Reinforcement Improvement und AI Software Hardening. Jede Methodenkarte enth\u00e4lt spezifische Prompts, Patterns und Denkmodelle f\u00fcr den Einsatz von KI-Tools in echten Entwicklungsszenarien.',
         'faq.q4': 'F\u00fcr wen sind AI Developer Cards geeignet?',
