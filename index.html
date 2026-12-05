@@ -1395,13 +1395,15 @@
     html[lang="en"] .quote-text::after { content: '\201D'; }
     .quote-who { font-size: 12px; line-height: 1.6; letter-spacing: 0.02em; color: var(--text-dim); }
     .quote-who b { color: var(--green); font-weight: 700; }
+    .quote-wide { grid-column: 1 / -1; }
+    .quote-wide .quote-text { font-size: 26px; }
     .quote-note { margin-top: 16px; font-size: 12px; color: var(--text-xdim); }
     .quote-note:empty { display: none; }
     @media (max-width: 760px) {
       #testimonials { padding: 64px 0; }
       .quote-grid { grid-template-columns: 1fr; }
       .quote { padding: 24px 20px; }
-      .quote-text { font-size: 19px; }
+      .quote-text, .quote-wide .quote-text { font-size: 19px; }
     }
     #benefits { padding: 96px 0; border-bottom: 1px solid var(--border); }
     .benefits-title { font-family: var(--font-display); font-weight: 800; font-size: clamp(32px, 5vw, 60px); line-height: 1; letter-spacing: -0.02em; }
@@ -1884,6 +1886,10 @@
       </div>
       <h2 id="testimonials-title" class="benefits-title reveal" data-i18n="testimonials.title">Early feedback.</h2>
       <div class="quote-grid">
+        <figure class="quote quote-wide reveal">
+          <blockquote class="quote-text" data-i18n="testimonials.q3">Ingo has created splendid cards on AI that help developers along the transition.</blockquote>
+          <figcaption class="quote-who"><b>Stephan Schmidt</b> <span data-i18n="testimonials.q3.source">· CTO coach, author of “Amazing CTO” · Amazing CTO Newsletter</span></figcaption>
+        </figure>
         <figure class="quote reveal">
           <blockquote class="quote-text" data-i18n="testimonials.q1">I've started playing through the story of your AI Developer Cards. I've only made it to Model Selection so far, but I'm already thrilled. It turned out really great!</blockquote>
           <figcaption class="quote-who"><b>Jochen Kraushaar</b> <span data-i18n="testimonials.q1.source">· LinkedIn message</span></figcaption>
@@ -1893,7 +1899,7 @@
           <figcaption class="quote-who"><b>Ralf D. Müller</b> <span data-i18n="testimonials.q2.source">· creator of docToolchain, maintainer of the Semantic Anchors catalog · LinkedIn comment</span></figcaption>
         </figure>
       </div>
-      <p class="quote-note reveal" data-i18n="testimonials.note">Quotes translated from German.</p>
+      <p class="quote-note reveal" data-i18n="testimonials.note">Quotes by Jochen Kraushaar and Ralf D. Müller translated from German.</p>
     </div>
   </section>
 
@@ -2065,11 +2071,13 @@
         'buy.button': "Buy now <span class=\"arrow\" aria-hidden=\"true\">&rarr;</span>",
         'hero.more': "Which problems does it solve? <span class=\"arrow\">&rarr;</span>",
         'testimonials.title': "Early feedback.",
+        'testimonials.q3': "Ingo has created splendid cards on AI that help developers along the transition.",
+        'testimonials.q3.source': "\u00b7 CTO coach, author of \u201cAmazing CTO\u201d \u00b7 Amazing CTO Newsletter",
         'testimonials.q1': "I've started playing through the story of your AI Developer Cards. I've only made it to Model Selection so far, but I'm already thrilled. It turned out really great!",
         'testimonials.q1.source': "\u00b7 LinkedIn message",
         'testimonials.q2': "Thank you, Ingo, for the attention to detail you put into the cards. The cards are great, and the audiobook is perfect for going deeper into the topics on the side!",
         'testimonials.q2.source': "\u00b7 creator of docToolchain, maintainer of the Semantic Anchors catalog \u00b7 LinkedIn comment",
-        'testimonials.note': "Quotes translated from German.",
+        'testimonials.note': "Quotes by Jochen Kraushaar and Ralf D. M\u00fcller translated from German.",
         'benefits.title': "Your problem. Your card.",
         'benefits.lead': "Every method solves a concrete problem from working with coding agents. Six examples from 45+ methods:",
         'benefits.b1.problem': "The agent builds something other than what you meant.",
@@ -2175,11 +2183,13 @@
         'buy.button': "Jetzt kaufen <span class=\"arrow\" aria-hidden=\"true\">&rarr;</span>",
         'hero.more': "Welche Probleme l\u00f6st das? <span class=\"arrow\">&rarr;</span>",
         'testimonials.title': "Erste Stimmen.",
+        'testimonials.q3': "Ingo hat gro\u00dfartige Karten \u00fcber KI gemacht, die Entwicklern beim Umstieg helfen.",
+        'testimonials.q3.source': "\u00b7 CTO-Coach, Autor von \u201eAmazing CTO\u201c \u00b7 Amazing CTO Newsletter",
         'testimonials.q1': "Ich habe angefangen, die Story eurer AI Developer Cards durchzuspielen. Ich bin zwar erst bis zur Model Selection gekommen, aber jetzt schon schwer begeistert. Das ist echt toll geworden!",
         'testimonials.q1.source': "\u00b7 per LinkedIn-Nachricht",
         'testimonials.q2': "Danke Ingo f\u00fcr die Liebe zum Detail, die Du in die Karten gesteckt hast. Die Karten sind super und das H\u00f6rbuch ist klasse, um die Themen nebenbei zu vertiefen!",
         'testimonials.q2.source': "\u00b7 docToolchain-Gr\u00fcnder, betreut den Semantic-Anchors-Katalog \u00b7 Kommentar auf LinkedIn",
-        'testimonials.note': "",
+        'testimonials.note': "Zitat von Stephan Schmidt aus dem Englischen \u00fcbersetzt.",
         'benefits.title': "Dein Problem. Deine Karte.",
         'benefits.lead': "Jede Methode l\u00f6st ein konkretes Problem aus der Arbeit mit Coding-Agenten. Sechs Beispiele aus 45+ Methoden:",
         'benefits.b1.problem': "Der Agent baut etwas anderes, als du gemeint hast.",
