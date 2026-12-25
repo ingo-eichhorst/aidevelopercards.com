@@ -192,7 +192,35 @@
   <link rel="preload" href="/fonts/Syne-700-800-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css">
   <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.counter.dev; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://app.aidevelopercards.com https://t.counter.dev;" />
+
+  <!-- Visitor statistics, described in /datenschutz/ and /privacy/. A browser that objects
+       (Do Not Track, Global Privacy Control) is counted by neither. -->
+  <script>
+    (function () {
+      if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+
+      // Our own: sends this page's path and the host the visitor came from; stores nothing.
+      var from = '';
+      try { from = new URL(document.referrer).host; } catch (e) {}
+      function send(kind) {
+        fetch('https://app.aidevelopercards.com/stats/hit', {
+          method: 'POST', credentials: 'omit', keepalive: true, referrerPolicy: 'origin',
+          body: new URLSearchParams({ kind: kind, page: location.pathname, from: from })
+        }).catch(function () {});
+      }
+      send('view');
+      if (from !== location.host) setTimeout(function () { send('visit'); }, 4500);
+
+      // counter.dev, only until both have shown the same numbers for a few days. Then remove
+      // this block, both counter.dev hosts in the policy above, and its text in the notices.
+      var old = document.createElement('script');
+      old.src = 'https://cdn.counter.dev/script.js';
+      old.dataset.id = '2d845c2a-ed61-4410-8850-e6339766176f';
+      old.dataset.utcoffset = '1';
+      document.head.appendChild(old);
+    })();
+  </script>
 
   <script>
     // Enable JS-dependent animations (content stays visible for non-JS crawlers)
