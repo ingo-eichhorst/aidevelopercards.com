@@ -203,14 +203,21 @@
       // Our own: sends this page's path and the host the visitor came from; stores nothing.
       var from = '';
       try { from = new URL(document.referrer).host; } catch (e) {}
-      function send(kind) {
+      function send(kind, steps) {
+        var body = new URLSearchParams({ kind: kind, page: location.pathname, from: from });
+        (steps || []).forEach(function (step) { body.append('step', step); });
         fetch('https://app.aidevelopercards.com/stats/hit', {
-          method: 'POST', credentials: 'omit', keepalive: true, referrerPolicy: 'origin',
-          body: new URLSearchParams({ kind: kind, page: location.pathname, from: from })
+          method: 'POST', credentials: 'omit', keepalive: true, referrerPolicy: 'origin', body: body
         }).catch(function () {});
       }
       send('view');
       if (from !== location.host) setTimeout(function () { send('visit'); }, 4500);
+
+      // Who goes on to the app or to the purchase. The server counts each once per visitor and day.
+      document.addEventListener('click', function (event) {
+        var link = event.target.closest('a[href^="https://app.aidevelopercards.com/app/"]');
+        if (link) send('step', ['click', link.search.indexOf('view=payment') > 0 ? 'click_shop' : 'click_app']);
+      });
 
       // counter.dev, only until both have shown the same numbers for a few days. Then remove
       // this block, both counter.dev hosts in the policy above, and its text in the notices.
