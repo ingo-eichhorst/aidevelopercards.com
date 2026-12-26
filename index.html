@@ -172,7 +172,7 @@
             "name": "What is included in the card deck?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The physical deck contains nine quest cards and 45+ method cards. The companion app includes the complete PRESS START story, the latest card versions, articles, references, learning exercises and prompts you can copy. Start with the story or look up a method directly."
+              "text": "The physical deck contains nine quest cards and 45+ method cards. The companion app includes the complete PRESS START story, all cards in digital form, articles, references, learning exercises and prompts you can copy. Start with the story or look up a method directly."
             }
           },
           {
@@ -1385,6 +1385,12 @@
       #hero .hero-price-meta { font-size: 11px; }
     }
 
+    /* Note on images made with AI, kept clear of the text and buttons around it. */
+    .ai-image { position: relative; }
+    .ai-note { position: absolute; left: 12px; bottom: 8px; z-index: 2; padding: 2px 6px; background: rgba(12,9,8,.82); color: #e2e2f0; font-size: 12px; line-height: 1.4; }
+    #hero .ai-note { left: auto; right: 12px; }
+    @media (max-width: 759px) { #hero .ai-note { left: 16px; right: auto; } }
+
     #testimonials { padding: 96px 0; border-bottom: 1px solid var(--border); }
     .quote-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); margin-top: 48px; }
     .quote { margin: 0; background: var(--bg); padding: 36px 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
@@ -1495,7 +1501,7 @@
       <h3>Who are AI Developer Cards for?</h3>
       <p>The cards are for developers, team leads and trainers. Use the methods on your own coding tasks, establish shared practices in your team or lead a workshop. The nine quests guide you from your first prototype to production. Learn with the PRESS START story in the companion app or look up a method for your current problem.</p>
       <h3>What is included in the card deck?</h3>
-      <p>The physical deck contains nine quest cards and 45+ method cards. The companion app includes the complete PRESS START story, the latest card versions, articles, references, learning exercises and prompts you can copy. Start with the story or look up a method directly.</p>
+      <p>The physical deck contains nine quest cards and 45+ method cards. The companion app includes the complete PRESS START story, all cards in digital form, articles, references, learning exercises and prompts you can copy. Start with the story or look up a method directly.</p>
       <h3>What does the deck cost and where do you deliver?</h3>
       <p>The deck is available now in German or English. One box costs €79, final price. No VAT is shown because we are a small business under § 19 UStG. DHL shipping costs €6.90 once per order, and you can order 1 to 9 decks of the same language at a time. We deliver to addresses in Germany only, excluding Heligoland and Büsingen. In stock: dispatch no later than 7 working days after payment is received, delivery no later than 11 working days after payment is received. Companion app access is included for the account you buy with. Buy at https://app.aidevelopercards.com/app/?view=payment</p>
     </div>
@@ -1543,6 +1549,7 @@
   <!-- ── HERO ─────────────────────────────────────────────────── -->
   <section id="hero">
     <img class="hero-photo" src="images/hero-neon-workspace.webp" alt="AI Developer Cards box in a neon-lit developer workspace" width="1916" height="821" fetchpriority="high" decoding="async">
+    <span class="ai-note" data-i18n="image.ai">Image created with AI</span>
     <div class="hero-content">
       <div class="hero-label">
         <span class="blink"></span>
@@ -1743,7 +1750,10 @@
     <div class="features-grid" style="margin-top: 56px;">
 
       <div class="feature-cell reveal">
+        <div class="ai-image">
         <img src="images/cards.webp" alt="AI Developer Cards box and cards in an isometric view" class="feature-image feature-image-contain" loading="lazy" width="1672" height="941" />
+        <span class="ai-note" data-i18n="image.ai">Image created with AI</span>
+        </div>
         <div class="feature-body">
           <div class="feature-num">01 // tactile_box_set</div>
           <h3 class="feature-title display" data-i18n="features.f1.title">Large-format physical cards</h3>
@@ -1767,9 +1777,9 @@
       <div class="feature-cell reveal reveal-delay-2">
         <img src="images/edge.webp" alt="Two Model Selection cards with rounded borders showing an update from v1.1 to v1.2" class="feature-image feature-image-contain" loading="lazy" width="800" height="643" />
         <div class="feature-body">
-          <div class="feature-num">03 // always_current</div>
-          <h3 class="feature-title display" data-i18n="features.f3.title">Evergreen knowledge base</h3>
-          <p class="feature-desc" data-i18n="features.f3.desc">Constant app updates and discounted booster packs keep your toolbox aligned with the latest LLM capabilities, toolchains, and best practices.</p>
+          <div class="feature-num">03 // app_access</div>
+          <h3 class="feature-title display" data-i18n="features.f3.title">At least five years of app access</h3>
+          <p class="feature-desc" data-i18n="features.f3.desc">Your box comes with the companion app for at least five years: no subscription, no further fees for the app. During that time we fix bugs and ship security updates. And your cards keep working after that.</p>
         </div>
       </div>
 
@@ -2011,7 +2021,7 @@
         </div>
         <div class="faq-item reveal">
           <h3 class="faq-q" data-i18n="faq.q5">What is included in the card deck?</h3>
-          <p class="faq-a" data-i18n="faq.a5">The physical deck contains nine quest cards and 45+ method cards. The companion app includes the complete PRESS START story, the latest card versions, articles, references, learning exercises and prompts you can copy. Start with the story or look up a method directly.</p>
+          <p class="faq-a" data-i18n="faq.a5">The physical deck contains nine quest cards and 45+ method cards. The companion app includes the complete PRESS START story, all cards in digital form, articles, references, learning exercises and prompts you can copy. Start with the story or look up a method directly.</p>
         </div>
         <div class="faq-item reveal">
           <h3 class="faq-q" data-i18n="faq.q6">What does the deck cost and where do you deliver?</h3>
@@ -2095,7 +2105,7 @@
         'box.title': "In the box",
         'box.i1': "<strong>56 large-format cards:</strong> 9 quests and 45+ methods from more than 100 workshops",
         'box.i2': "Every method with sources, effort and a practical tip",
-        'box.i3': "Companion app with copy-ready prompts and the latest card versions",
+        'box.i3': "Companion app with copy-ready prompts and all cards in digital form",
         'box.i4': "Alex's whole story, also as an audio drama",
         'box.i5': "In German or English",
         'nav.cards': 'Cards',
@@ -2114,14 +2124,15 @@
         'showcase.title': 'The deck.',
         'showcase.hint': "cards from all 9 quests \u00b7 click to flip",
         'features.headline': 'Cheat codes that survived 100+ workshops.<br><span style="color: var(--text-dim); font-size: 0.7em; font-weight: 600;">Zero fluff.</span>',
+        'image.ai': 'Image created with AI',
         'features.f1.title': 'Large-format physical cards',
         'features.f1.desc': 'Premium card stock, oversized format. 9 quest cards and 45+ method cards covering every scenario from first prototype to production hardening.',
         'features.f2.title': "Story and digital cards",
         'features.f2.desc': "Read PRESS START in the companion app. Follow developer Alex and his coding agent Sprite. The story shows you when each method helps. Open the relevant cards, learn more with articles and references, try learning exercises and copy prompts for your work.",
         'features.f2.story': "Start story →",
         'features.f2.cards': "Look up cards →",
-        'features.f3.title': 'Evergreen knowledge base',
-        'features.f3.desc': 'Constant app updates and discounted booster packs keep your toolbox aligned with the latest LLM capabilities, toolchains, and best practices.',
+        'features.f3.title': 'At least five years of app access',
+        'features.f3.desc': 'Your box comes with the companion app for at least five years: no subscription, no further fees for the app. During that time we fix bugs and ship security updates. And your cards keep working after that.',
         'quests.title': 'The quest map.',
         'quests.desc': 'Each quest is a focused mission \u2014 a curated sequence of methods from problem to production.',
         'quests.q0.count': '5 methods',
@@ -2168,7 +2179,7 @@
         'faq.q4': 'Who are AI Developer Cards for?',
         'faq.a4': "The cards are for developers, team leads and trainers. Use the methods on your own coding tasks, establish shared practices in your team or lead a workshop. The nine quests guide you from your first prototype to production. Learn with the PRESS START story in the companion app or look up a method for your current problem.",
         'faq.q5': 'What is included in the card deck?',
-        'faq.a5': "The physical deck contains nine quest cards and 45+ method cards. The companion app includes the complete PRESS START story, the latest card versions, articles, references, learning exercises and prompts you can copy. Start with the story or look up a method directly.",
+        'faq.a5': "The physical deck contains nine quest cards and 45+ method cards. The companion app includes the complete PRESS START story, all cards in digital form, articles, references, learning exercises and prompts you can copy. Start with the story or look up a method directly.",
         'faq.q6': 'What does the deck cost and where do you deliver?',
         'faq.a6': 'The deck is available now in German or English. One box costs \u20ac79, final price. No VAT is shown because we are a small business under \u00a7 19 UStG. DHL shipping costs \u20ac6.90 once per order, and you can order 1 to 9 decks of the same language at a time. We deliver to addresses in Germany only, excluding Heligoland and B\u00fcsingen. In stock: dispatch no later than 7 working days after payment is received, delivery no later than 11 working days after payment is received. Companion app access is included for the account you buy with.'
       },
@@ -2207,7 +2218,7 @@
         'box.title': "In der Box",
         'box.i1': "<strong>56 gro\u00dfformatige Karten:</strong> 9 Quests und 45+ Methoden aus mehr als 100 Workshops",
         'box.i2': "Jede Methode mit Quellen, Aufwand und Praxistipp",
-        'box.i3': "Companion-App mit Prompts zum Kopieren und den neuesten Kartenversionen",
+        'box.i3': "Companion-App mit Prompts zum Kopieren und allen Karten in digitaler Form",
         'box.i4': "Alex\u2019 ganze Geschichte, auch als H\u00f6rspiel",
         'box.i5': "Auf Deutsch oder Englisch",
         'nav.cards': 'Karten',
@@ -2226,14 +2237,15 @@
         'showcase.title': 'Das Deck.',
         'showcase.hint': "Karten aus allen 9 Quests \u00b7 Klicken zum Umdrehen",
         'features.headline': 'Cheat Codes, die 100+ Workshops überlebt haben.<br><span style="color: var(--text-dim); font-size: 0.7em; font-weight: 600;">Zero Fluff.</span>',
+        'image.ai': 'Bild mit KI erstellt',
         'features.f1.title': 'Physische Karten im Gro\u00dfformat',
         'features.f1.desc': 'Premium-Karton, \u00dcberformat. 9 Quest-Karten und 45+ Methoden-Karten f\u00fcr jedes Szenario \u2014 vom ersten Prototyp bis zum Production Hardening.',
         'features.f2.title': "Story und digitale Karten",
         'features.f2.desc': "Lies PRESS START in der Companion App. Begleite Entwickler Alex und seinen Coding-Agenten Sprite. Die Story zeigt dir, wann welche Methode hilft. Öffne die passenden Karten, vertiefe sie mit Artikeln und Quellen, nutze Lernübungen und kopiere Prompts für deine Arbeit.",
         'features.f2.story': "Story starten →",
         'features.f2.cards': "Karten nachschlagen →",
-        'features.f3.title': 'Immer aktuelle Wissensbasis',
-        'features.f3.desc': 'Regelm\u00e4\u00dfige App-Updates und verg\u00fcnstigte Booster-Packs halten deine Toolbox auf dem neuesten Stand der LLM-F\u00e4higkeiten, Toolchains und Best Practices.',
+        'features.f3.title': 'Mindestens fünf Jahre App-Zugang',
+        'features.f3.desc': 'Zu deiner Box gehört die Companion App für mindestens fünf Jahre: kein Abo, keine weiteren Gebühren für die App. In dieser Zeit beheben wir Fehler und liefern Sicherheitsupdates. Und deine Karten funktionieren auch danach.',
         'quests.title': 'Die Quest-Map.',
         'quests.desc': 'Jeder Quest ist eine fokussierte Mission \u2014 eine kuratierte Abfolge von Methoden vom Problem zur Produktion.',
         'quests.q0.count': '5 Methoden',
@@ -2280,7 +2292,7 @@
         'faq.q4': 'F\u00fcr wen sind AI Developer Cards geeignet?',
         'faq.a4': "Die Karten richten sich an Entwickler, Team Leads und Trainer. Wende die Methoden auf eigene Coding-Aufgaben an, schaffe gemeinsame Arbeitsweisen im Team oder leite einen Workshop. Die neun Quests begleiten dich vom ersten Prototyp bis zum Produktionsbetrieb. Lerne mit der Story PRESS START in der Companion App oder schlage eine Methode für dein aktuelles Problem nach.",
         'faq.q5': 'Was ist im Kartendeck enthalten?',
-        'faq.a5': "Das physische Deck enthält neun Questkarten und 45+ Methodenkarten. In der Companion App findest du die ganze Geschichte PRESS START, aktuelle Kartenversionen, Artikel, Quellen, Lernübungen und kopierbare Prompts. Starte mit der Story oder schlage eine Methode direkt nach.",
+        'faq.a5': "Das physische Deck enthält neun Questkarten und 45+ Methodenkarten. In der Companion App findest du die ganze Geschichte PRESS START, alle Karten in digitaler Form, Artikel, Quellen, Lernübungen und kopierbare Prompts. Starte mit der Story oder schlage eine Methode direkt nach.",
         'faq.q6': 'Was kostet das Deck und wohin liefert ihr?',
         'faq.a6': 'Das Deck ist jetzt auf Deutsch oder Englisch erh\u00e4ltlich. Eine Box kostet 79 \u20ac (Endpreis). Als Kleinunternehmer nach \u00a7 19 UStG weisen wir keine Umsatzsteuer aus. Der DHL-Versand kostet einmal pro Bestellung 6,90 \u20ac, pro Bestellung sind 1 bis 9 Decks derselben Sprache m\u00f6glich. Wir liefern nur an Adressen in Deutschland, nicht nach Helgoland und B\u00fcsingen. Auf Lager: Versand sp\u00e4testens 7 Arbeitstage nach Zahlungseingang, Lieferung sp\u00e4testens 11 Arbeitstage nach Zahlungseingang. Zum Kauf geh\u00f6rt der App-Zugang f\u00fcr das Konto, mit dem du kaufst.'
       }
@@ -2604,10 +2616,12 @@
         <h3>Provider</h3>
         <p>Ingo Eichhorst<br>Better Be Great (sole proprietor)<br>Goethestraße 55h<br>15566 Schöneiche<br>Germany</p>
         <h3>Contact</h3>
-        <p>Email: <a href="mailto:support@betterbegreat.com">support@betterbegreat.com</a></p>
+        <p>Phone: <a href="tel:+4916094606474">+49 160 94 60 64 74</a><br>Email: <a href="mailto:support@betterbegreat.com">support@betterbegreat.com</a></p>
+        <h3>Point of contact (DSA)</h3>
+        <p>Single point of contact for authorities and users under Articles 11 and 12 of Regulation (EU) 2022/2065 (DSA): <a href="mailto:support@betterbegreat.com">support@betterbegreat.com</a>. You can write to us in German or English. Please send reports of illegal content to the same address.</p>
         <h3>VAT ID</h3>
         <p>VAT identification number pursuant to § 27 a of the German VAT Act: DE 339 584 597</p>
-        <h3>Responsible for content (§ 55 para. 2 RStV)</h3>
+        <h3>Responsible for content (§ 18 para. 2 MStV)</h3>
         <p>Ingo Eichhorst<br>Goethestraße 55h<br>15566 Schöneiche</p>
         <h3>Disclaimer</h3>
         <p>The contents of this website have been prepared with the greatest possible care. However, no guarantee can be given for the accuracy, completeness, or timeliness of the content.</p>
@@ -2618,17 +2632,18 @@
       <div class="pm-lang" data-lang-block="de">
         <p class="pm-label">&gt; cat impressum.txt</p>
         <h2 class="pm-title">Impressum</h2>
-        <h3>Angaben gemäß § 5 TMG</h3>
+        <h3>Angaben gemäß § 5 DDG</h3>
         <p>Ingo Eichhorst<br>Better Be Great (Inh. Ingo Eichhorst)<br>Goethestraße 55h<br>15566 Schöneiche<br>Deutschland</p>
         <h3>Kontakt</h3>
-        <p>E-Mail: <a href="mailto:support@betterbegreat.com">support@betterbegreat.com</a></p>
+        <p>Telefon: <a href="tel:+4916094606474">+49 160 94 60 64 74</a><br>E-Mail: <a href="mailto:support@betterbegreat.com">support@betterbegreat.com</a></p>
+        <h3>Zentrale Kontaktstelle (DSA)</h3>
+        <p>Zentrale Kontaktstelle für Behörden und Nutzer nach Art. 11 und 12 der Verordnung (EU) 2022/2065 (DSA): <a href="mailto:support@betterbegreat.com">support@betterbegreat.com</a>. Die Kommunikation ist auf Deutsch und Englisch möglich. Hinweise auf rechtswidrige Inhalte gehen an dieselbe Adresse.</p>
         <h3>Umsatzsteuer-ID</h3>
         <p>Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: DE 339 584 597</p>
-        <h3>Verantwortlicher i.S.d. § 55 Abs. 2 RStV</h3>
+        <h3>Verantwortlicher i.S.d. § 18 Abs. 2 MStV</h3>
         <p>Ingo Eichhorst<br>Goethestraße 55h<br>15566 Schöneiche</p>
         <h3>Haftungsausschluss</h3>
         <p>Die Inhalte dieser Website wurden mit größtmöglicher Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte kann jedoch keine Gewähr übernommen werden.</p>
-        <p>Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.</p>
         <h3>Urheberrecht</h3>
         <p>Die durch den Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet.</p>
       </div>
