@@ -192,10 +192,10 @@
   <link rel="preload" href="/fonts/Syne-700-800-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css">
   <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.counter.dev; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://app.aidevelopercards.com https://t.counter.dev;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://app.aidevelopercards.com;" />
 
   <!-- Visitor statistics, described in /datenschutz/ and /privacy/. A browser that objects
-       (Do Not Track, Global Privacy Control) is counted by neither. -->
+       (Do Not Track, Global Privacy Control) is excluded. -->
   <script>
     (function () {
       if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
@@ -218,14 +218,6 @@
         var link = event.target.closest('a[href^="https://app.aidevelopercards.com/app/"]');
         if (link) send('step', ['click', link.search.indexOf('view=payment') > 0 ? 'click_shop' : 'click_app']);
       });
-
-      // counter.dev, only until both have shown the same numbers for a few days. Then remove
-      // this block, both counter.dev hosts in the policy above, and its text in the notices.
-      var old = document.createElement('script');
-      old.src = 'https://cdn.counter.dev/script.js';
-      old.dataset.id = '2d845c2a-ed61-4410-8850-e6339766176f';
-      old.dataset.utcoffset = '1';
-      document.head.appendChild(old);
     })();
   </script>
 
